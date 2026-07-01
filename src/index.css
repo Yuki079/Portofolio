@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --surface: #f7f1e4;
+  --text: #1c2a39;
+  --text-soft: #2b435d;
+  --muted: #5d6f83;
+  --accent: #cc5d1b;
+  --accent-strong: #aa3a13;
+  --line: #e8dfcf;
+  --line-strong: #d8c9b1;
+  --card-shadow: 0 10px 24px rgba(37, 56, 79, 0.08);
+  --display: 'Fraunces', Georgia, serif;
+  --body: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 0%, #fffdf8 0, transparent 40%),
+    radial-gradient(circle at 100% 15%, #fff4df 0, transparent 35%),
+    var(--surface);
+  color: var(--text);
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
