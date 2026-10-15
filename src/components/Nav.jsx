@@ -3,6 +3,7 @@ const NAV_ITEMS = [
   { label: 'Tentang', href: '#about' },
   { label: 'Keahlian', href: '#skills' },
   { label: 'Project', href: '#projects' },
+  { label: 'Sertifikat', href: '#certificates' },
   { label: 'Kontak', href: '#contact' },
 ]
 

@@ -1,6 +1,6 @@
 const CONTACTS = [
   { label: 'Email', handle: 'yukifalah24@gmail.com', url: 'mailto:yukifalah24@gmail.com' },
-  { label: 'Telepon', handle: '+62 857-0108-8002', url: 'tel:+6285701088002' },
+  { label: 'WhatsApp', handle: '+62 857-0108-8002', url: 'https://wa.me/628895546322?text=Halo%20Yuki%2C%20saya%20ingin%20berdiskusi%20lebih%20lanjut.' },
   { label: 'GitHub', handle: 'Yuki079', url: 'https://github.com/Yuki079' },
   { label: 'Instagram', handle: '@ykiii.lflh', url: 'https://instagram.com/ykiii.lflh' },
   { label: 'LinkedIn', handle: 'Muhammad Yuki Al Falah', url: 'https://linkedin.com/in/muhammadyuki' },

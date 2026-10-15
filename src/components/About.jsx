@@ -1,6 +1,6 @@
 const FACTS = [
   { label: 'Domisili', value: 'Yogyakarta, Indonesia' },
-  { label: 'Pendidikan', value: 'SMK RPL and Self Learning Developer' },
+  { label: 'Pendidikan', value: 'Universitas Islam Indonesia - Informatika (Semester 1)' },
   { label: 'Fokus', value: 'Frontend, Backend, REST API, and Database' },
   { label: 'GitHub', value: 'github.com/Yuki079' },
   { label: 'Status', value: 'Open to Work' },
@@ -10,7 +10,7 @@ function About() {
   return (
     <section id="about" className="section-wrap content-section">
       <p className="section-kicker">Tentang Saya</p>
-      <h3 className="section-title">Lulusan Rekayasa Perangkat Lunak</h3>
+      <h3 className="section-title">Mahasiswa Informatika</h3>
       <div className="about-grid">
         <div>
           <p className="lead">

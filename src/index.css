@@ -7,15 +7,15 @@
 }
 
 :root {
-  --surface: #f7f1e4;
-  --text: #1c2a39;
-  --text-soft: #2b435d;
-  --muted: #5d6f83;
-  --accent: #cc5d1b;
-  --accent-strong: #aa3a13;
-  --line: #e8dfcf;
-  --line-strong: #d8c9b1;
-  --card-shadow: 0 10px 24px rgba(37, 56, 79, 0.08);
+  --surface: #050b16;
+  --text: #f4f8ff;
+  --text-soft: #dce9ff;
+  --muted: #8ea5c8;
+  --accent: #79cfff;
+  --accent-strong: #3b8dff;
+  --line: rgba(121, 207, 255, 0.16);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --card-shadow: 0 18px 40px rgba(0, 6, 20, 0.42);
   --display: 'Fraunces', Georgia, serif;
   --body: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
 }
@@ -26,13 +26,14 @@ html {
 
 body {
   background:
-    radial-gradient(circle at 10% 0%, #fffdf8 0, transparent 40%),
-    radial-gradient(circle at 100% 15%, #fff4df 0, transparent 35%),
+    radial-gradient(circle at 10% 0%, rgba(121, 207, 255, 0.16) 0, transparent 38%),
+    radial-gradient(circle at 100% 15%, rgba(59, 141, 255, 0.18) 0, transparent 32%),
     var(--surface);
   color: var(--text);
   font-family: var(--body);
   -webkit-font-smoothing: antialiased;
   line-height: 1.5;
+  min-height: 100vh;
 }
 
 a {

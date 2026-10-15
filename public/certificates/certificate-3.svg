@@ -1,0 +1,17 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="32" fill="url(#paint0_linear_1_2)"/>
+  <rect x="70" y="70" width="1060" height="660" rx="26" fill="#FBFDFF" fill-opacity="0.96"/>
+  <circle cx="270" cy="620" r="150" fill="#D7F1FF"/>
+  <circle cx="910" cy="250" r="170" fill="#C8E7FF"/>
+  <text x="600" y="230" text-anchor="middle" fill="#123A59" font-size="40" font-family="Arial, sans-serif" font-weight="700">FREECODECAMP</text>
+  <text x="600" y="322" text-anchor="middle" fill="#0D1E2D" font-size="58" font-family="Arial, sans-serif" font-weight="800">Responsive Web Design</text>
+  <text x="600" y="410" text-anchor="middle" fill="#425E7B" font-size="28" font-family="Arial, sans-serif">UI/UX & Mobile Friendly Layout</text>
+  <rect x="425" y="455" width="350" height="92" rx="18" fill="#7CCBFF" fill-opacity="0.18"/>
+  <text x="600" y="515" text-anchor="middle" fill="#0D1E2D" font-size="30" font-family="Arial, sans-serif" font-weight="700">2023</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="100" y1="40" x2="1050" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1C30"/>
+      <stop offset="1" stop-color="#5385FF"/>
+    </linearGradient>
+  </defs>
+</svg>
