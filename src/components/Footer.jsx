@@ -14,8 +14,6 @@ const SOCIALS = [
   { label: 'LinkedIn', href: 'https://linkedin.com/in/muhammadyuki', icon: 'linkedin' },
   { label: 'GitHub', href: 'https://github.com/Yuki079', icon: 'github' },
   { label: 'Instagram', href: 'https://instagram.com/ykiii.lflh', icon: 'instagram' },
-  { label: 'YouTube', href: 'https://youtube.com', icon: 'youtube' },
-  { label: 'Twitter', href: 'https://twitter.com', icon: 'twitter' },
 ]
 
 function SocialIcon({ type }) {
@@ -44,15 +42,6 @@ function SocialIcon({ type }) {
         <circle cx="8" cy="8" r="2.6" fill="none" stroke="currentColor" strokeWidth="1.4" />
         <circle cx="11.7" cy="4.3" r=".8" fill="currentColor" />
       </>
-    ),
-    youtube: (
-      <>
-        <rect x="1.5" y="3" width="13" height="10" rx="2.5" fill="none" stroke="currentColor" strokeWidth="1.4" />
-        <path d="m7 6.2 3 1.8-3 1.8z" fill="currentColor" />
-      </>
-    ),
-    twitter: (
-      <path d="M13.9 4.1a4.2 4.2 0 0 1-1.2.4c.4-.3.8-.8.9-1.3-.4.3-.9.5-1.5.6a2.2 2.2 0 0 0-3.8 1.5c0 .2 0 .4.1.5A6.3 6.3 0 0 1 3 3.6a2.2 2.2 0 0 0 .7 3 2.1 2.1 0 0 1-1-.3v.1a2.2 2.2 0 0 0 1.8 2.2c-.3.1-.6.1-.9 0a2.2 2.2 0 0 0 2.1 1.5A4.5 4.5 0 0 1 2.6 11a6.4 6.4 0 0 0 3.5 1c4.2 0 6.5-3.5 6.5-6.5v-.3c.5-.3.9-.7 1.2-1.1z" fill="currentColor" />
     ),
   }
 
