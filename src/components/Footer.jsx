@@ -9,9 +9,9 @@ const FOOTER_LINKS = [
 ]
 
 const SOCIALS = [
-  { label: 'Telepon', href: 'tel:+6285701088002', icon: 'phone' },
+  { label: 'Telepon', href: 'tel:+628895546322', icon: 'phone' },
   { label: 'Email', href: 'mailto:yukifalah24@gmail.com', icon: 'mail' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/muhammadyuki', icon: 'linkedin' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/muhammad-yuki-al-falah-064a15386/', icon: 'linkedin' },
   { label: 'GitHub', href: 'https://github.com/Yuki079', icon: 'github' },
   { label: 'Instagram', href: 'https://instagram.com/ykiii.lflh', icon: 'instagram' },
 ]
@@ -19,7 +19,8 @@ const SOCIALS = [
 function SocialIcon({ type }) {
   const paths = {
     phone: (
-      <path d="M2.3 1.6c.5-.5 1.3-.5 1.8 0l1.4 1.4c.5.5.5 1.3 0 1.8l-.7.7c.3.9.9 1.7 1.6 2.4.7.7 1.6 1.3 2.4 1.6l.7-.7c.5-.5 1.3-.5 1.8 0l1.4 1.4c.5.5.5 1.3 0 1.8l-1.1 1.1c-.4.4-1 .6-1.6.4C7.4 14 1.9 8.6.9 3.2c-.1-.6.1-1.2.5-1.6z" fill="currentColor" />
+      <path d="M2.3 1.6c.5-.5 1.3-.5 1.8 0l1.4 1.4c.5.5.5 1.3 0 1.8l-.7.7c.3.9.9 1.7 1.6 2.4.7.7 1.6 1.3 2.4 1.6l.7-.7c.5-.5 1.3-.5 1.8 0l1.4 1.4c.5.5.5 1.3 0 1.8l-1.1 1.1c-.4.4-1 .6-1.6.4C7.4 14 1.9 8.6.9 3.2c-.1-.6.1-1.2+.5-1.
+6z" fill="currentColor" />
     ),
     mail: (
       <>

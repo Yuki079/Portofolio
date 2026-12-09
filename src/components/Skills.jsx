@@ -1,6 +1,5 @@
 const SKILLS = [
   { cat: 'Backend', name: 'PHP with Laravel', sub: 'Modular MVC and API Development' },
-  { cat: 'Backend', name: 'CodeIgniter', sub: 'Fast and structured web applications' },
   { cat: 'Database', name: 'MySQL and MariaDB', sub: 'Schema design and query optimization' },
   { cat: 'Frontend', name: 'HTML, CSS, JavaScript', sub: 'Responsive and maintainable interface' },
   { cat: 'Frontend', name: 'Tailwind and Bootstrap', sub: 'Utility and component based styling' },
